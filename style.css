@@ -1,0 +1,21 @@
+.traffic {
+    background-color: rgb(26, 26, 26);
+    width: 200px;
+    height: 400px;
+    border-radius: 5%;
+    
+}
+div {
+    background-color: white;
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    }
+    button {
+        font-size: 20px;
+    }
